@@ -14,7 +14,7 @@ A skill is instructions your agent will follow, and often code it will run, with
 
 ## 1. Get a copy without installing it
 
-Download it to a new, empty folder outside the project:
+If the folder is already on the computer, go to step 2. Otherwise download it to a new, empty folder outside the project:
 
 ```
 git clone --depth 1 https://github.com/OWNER/REPO some-empty-folder

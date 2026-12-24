@@ -1,6 +1,6 @@
 ---
 name: cut-token-use
-description: Find where the tokens go in Claude Code or Codex and cut the waste. Use when someone hits usage limits early, says a session fills up fast, asks why it costs so much, or wants a shorter CLAUDE.md or AGENTS.md. Measures saved sessions on their computer. Not for the token use of an app they are building.
+description: Find where the tokens go in Claude Code or Codex and cut the waste. Use when someone hits usage limits early, says a session fills up fast, asks why it costs so much, or wants a shorter CLAUDE.md or AGENTS.md. Measures saved Claude Code sessions on their computer; for Codex it checks the instruction files and servers. Not for the token use of an app they are building.
 license: MIT
 ---
 
@@ -18,7 +18,7 @@ python SKILL_DIR/scripts/tokens.py .
 
 It prints sizes, tool names and file paths, never what was said. Don't open the saved sessions yourself.
 
-In Claude Code, ask the person to type `/context` and tell you the biggest rows. That shows the size of the tools, which the script can't see.
+In Claude Code, ask the person to type `/context` and tell you the biggest rows. That shows the size of the tools, which the script can't see. If they can't answer, say that this part was not measured.
 
 ## 2. Find the biggest cause
 

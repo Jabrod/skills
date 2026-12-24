@@ -17,7 +17,7 @@ Copy what the person asked for, in their words. If you don't have it, ask. Don't
 ## 2. List the easy things to miss
 
 ```
-python SKILL_DIR/scripts/changes.py
+python SKILL_DIR/scripts/changes.py .
 ```
 
 If the work is committed, add `--base` with the version before it, such as `--base main`.
@@ -35,9 +35,9 @@ The script finds known patterns. You find the rest. Put each change in one group
 
 Look at the line in the file before you report it. `catch {}` around something that may fail harmlessly is fine. Leave it out.
 
-If a new package appears, find out if it exists and if the code uses it. The check-packages skill does the first part.
+If a new package appears, find out if it exists and if the code uses it. The check-packages skill does the first part. Without it, look the name up on npmjs.com or pypi.org.
 
-If a test was added, ask whether it would fail without the change. The prove-the-fix skill checks that.
+If a test was added, ask whether it would fail without the change. The prove-the-fix skill checks that. Without it, work the test through by hand with the old line.
 
 ## 4. Report
 

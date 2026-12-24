@@ -29,7 +29,7 @@ codex mcp add jabrod-context --url https://jabrod.com/api/mcp/context
 codex mcp login jabrod-context
 ```
 
-**Cursor**: add this to `.cursor/mcp.json`, then sign in when Cursor asks:
+**Grok Build (Cursor)**: add this to `.cursor/mcp.json`, then sign in when it asks:
 
 ```json
 { "mcpServers": { "jabrod-context": { "url": "https://jabrod.com/api/mcp/context" } } }

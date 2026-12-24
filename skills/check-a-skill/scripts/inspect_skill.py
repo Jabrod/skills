@@ -58,7 +58,7 @@ def main():
     if len(sys.argv) < 2 or not Path(sys.argv[1]).is_dir():
         sys.exit("PROBLEM  give the folder that holds the skill")
     root = Path(sys.argv[1]).resolve()
-    found, hosts, starts, unread, count, permissions = {}, {}, [], [], 0, []
+    found, hosts, starts, unread, count, permissions, media = {}, {}, [], [], 0, [], 0
 
     def add(name, where, text):
         found.setdefault(name, []).append(f"{where}  {shown(text)}")
@@ -76,6 +76,7 @@ def main():
                 continue
             size = path.stat().st_size
             if path.suffix.lower() in MEDIA:
+                media += 1
                 continue
             if path.suffix.lower() not in TEXT or size > 3_000_000:
                 unread.append(f"{where} ({size:,} bytes)")
@@ -151,6 +152,8 @@ def main():
         print(f"\nCOULD NOT READ ({len(unread)})")
         for row in unread[:15]:
             print("  " + row)
+    if media:
+        print(f"\n{media} pictures, fonts, PDFs or sounds were not read.")
     if not (starts or found or unread):
         print("\nNone of the known warning signs. That is not proof it is safe: read the instructions too.")
     else:

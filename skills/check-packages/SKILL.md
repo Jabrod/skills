@@ -35,7 +35,7 @@ Don't install a package to see if it works. Installing can run its code.
 | Does not exist | Don't install it. Find what the code needs it for, then use a known package or a few lines of code. |
 | One letter from a known name | Almost always a typing mistake. Use the known one. |
 | New, or used by few people | Open its page and source code. Does the code match what it says it does? Is the source linked? If you can't tell, don't use it. |
-| Its makers say not to use it | Use what they recommend instead. |
+| Its makers say not to use it | Use what they recommend. If they name nothing, choose a package that is still maintained, or something built into the language. |
 | Could not check | Say so. It is not a pass. |
 
 Being real and popular doesn't make a package safe, and few downloads don't make it bad. Many good packages are small.

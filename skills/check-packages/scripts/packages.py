@@ -106,7 +106,7 @@ def look_up(item, counts):
             notes.append(f"{len(files)} release")
         small, about = len(files) < 10, f"{len(files)} releases"
     if near and small:
-        notes.insert(0, f"one letter away from {near}, which is far better known")
+        notes.insert(0, f"one letter away from {near}, which is far better known ({about} for {name})")
     age = days_since(first)
     if age is not None and age < 90:
         notes.append(f"first published {age} days ago")
@@ -189,7 +189,7 @@ def main():
         elif notes:
             groups["CHECK BEFORE YOU TRUST IT"].append(f"{name} ({kind}){where}: {'; '.join(notes)}")
     good = [result for result in results if result[2] is True and not result[4]]
-    print(f"{len(results)} packages checked. {len(good)} have no warning signs.")
+    print(f"{len(results)} package{'s' * (len(results) != 1)} checked. No warning signs in {len(good)}.")
     for title, rows in groups.items():
         if rows:
             print(f"\n{title} ({len(rows)})")

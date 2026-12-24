@@ -29,7 +29,7 @@ codex mcp add jabrod-art --url https://jabrod.com/api/mcp/art
 codex mcp login jabrod-art
 ```
 
-**Cursor**: add this to `.cursor/mcp.json`, then sign in when Cursor asks:
+**Grok Build (Cursor)**: add this to `.cursor/mcp.json`, then sign in when it asks:
 
 ```json
 { "mcpServers": { "jabrod-art": { "url": "https://jabrod.com/api/mcp/art" } } }
