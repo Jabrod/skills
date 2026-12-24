@@ -1,0 +1,10 @@
+{
+  "name": "jabrod",
+  "version": "0.1.0",
+  "description": "Test the answers of your AI app, ask questions about your own documents, and make images and voice, from your coding tool.",
+  "author": { "name": "Jabrod", "url": "https://jabrod.com" },
+  "homepage": "https://jabrod.com",
+  "repository": "https://github.com/Jabrod/skills",
+  "license": "MIT",
+  "keywords": ["evals", "rag", "ai-testing", "documents", "images"]
+}

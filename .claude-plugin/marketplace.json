@@ -1,0 +1,12 @@
+{
+  "name": "jabrod",
+  "owner": { "name": "Jabrod", "email": "contact@jabrod.com" },
+  "description": "Free tools from Jabrod for people who build with AI.",
+  "plugins": [
+    {
+      "name": "jabrod",
+      "source": "./",
+      "description": "Test the answers of your AI app, ask questions about your own documents, and make images and voice."
+    }
+  ]
+}
