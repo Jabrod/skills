@@ -153,7 +153,7 @@ def main():
         for row in unread[:15]:
             print("  " + row)
     if media:
-        print(f"\n{media} pictures, fonts, PDFs or sounds were not read.")
+        print(f"\nPictures, fonts, PDFs and sounds not read: {media}.")
     if not (starts or found or unread):
         print("\nNone of the known warning signs. That is not proof it is safe: read the instructions too.")
     else:
