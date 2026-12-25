@@ -1,6 +1,6 @@
 ---
 name: ask-my-docs
-description: Put a person's documents (policies, manuals, product docs, notes, web pages) in Context by Jabrod and answer questions from them with sources. Use when someone wants answers with citations from their own documents, a document collection they can search from several AI tools, or mentions Jabrod Context. Needs a free Jabrod account. Not for searching code in the current project, or for one short file you can read directly.
+description: Put a person's documents (policies, manuals, product docs, notes, web pages) in Context by Jabrod and answer questions from them with sources. Use when someone wants answers with citations from their own documents, a document collection they can search from several AI tools, or mentions Jabrod Context. Needs a Jabrod account on Plus or Pro. Not for searching code in the current project, or for one short file you can read directly.
 license: MIT
 ---
 
@@ -12,7 +12,7 @@ Context by Jabrod keeps a set of documents and answers from them, showing the pa
 
 If the `jabrod-context` tools are already available, skip this.
 
-It needs a Jabrod account, which is free. Give the person the steps for their tool. They sign in or create the account themselves in the browser. Never ask for a password, and never type one.
+It needs a Jabrod account on the Plus or Pro plan ([jabrod.com/pricing](https://jabrod.com/pricing)). Give the person the steps for their tool. They sign in or create the account themselves in the browser. Never ask for a password, and never type one.
 
 **Claude Code**
 

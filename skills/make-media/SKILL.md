@@ -1,6 +1,6 @@
 ---
 name: make-media
-description: Make images, short video clips and voice-overs with Jabrod Art Studio from the coding tool, such as a hero image, product picture, thumbnail, app illustration, short promo clip or spoken narration, and save them in the project. Use when someone asks to generate an image, video or speech and has or wants a Jabrod account, or mentions Jabrod Art. Free accounts get 50 credits a month. Not for icons, charts or diagrams that are better written as SVG or code.
+description: Make images, short video clips and voice-overs with Jabrod Art Studio from the coding tool, such as a hero image, product picture, thumbnail, app illustration, short promo clip or spoken narration, and save them in the project. Use when someone asks to generate an image, video or speech and has or wants a Jabrod account, or mentions Jabrod Art. Free accounts get 50 credits a month; video starts at Plus. Not for icons, charts or diagrams that are better written as SVG or code.
 license: MIT
 ---
 
@@ -12,7 +12,7 @@ Jabrod Art Studio makes the picture, clip or voice. You help the person describe
 
 If the `jabrod-art` tools are already available, skip this.
 
-It needs a Jabrod account, which is free. Give the person the steps for their tool. They sign in or create the account themselves in the browser. Never ask for a password, and never type one.
+It needs a Jabrod account. A free one makes pictures and voice; video starts at Plus. Give the person the steps for their tool. They sign in or create the account themselves in the browser. Never ask for a password, and never type one.
 
 **Claude Code**
 

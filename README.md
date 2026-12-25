@@ -20,7 +20,7 @@ npx skills add Jabrod/skills
 | The answer is in a file somewhere | [ask-my-docs](skills/ask-my-docs) | "Answer from our refund policy" |
 | The page still has grey boxes | [make-media](skills/make-media) | "Make a hero image for this page" |
 
-The first nine need no account. The last two use a free [Jabrod](https://jabrod.com) account.
+The first nine need no account. `make-media` uses a free [Jabrod](https://jabrod.com) account (video starts at Plus), and `ask-my-docs` needs one on [Plus or Pro](https://jabrod.com/pricing).
 
 ## Add them
 
